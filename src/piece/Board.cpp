@@ -1,8 +1,9 @@
 #include "Board.h"
 
+#include "piece/Piece.h"
+
 #include <algorithm>
 #include <stdexcept>
-#include <utility>
 
 namespace piece {
 

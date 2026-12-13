@@ -1,7 +1,6 @@
 #include "../mck/game/CanvasMock.h"
 #include "../mck/piece/utilpiece.h"
 #include "../mck/state/utilstate.h"
-#include "game/Canvas.h"
 
 #include <gtest/gtest.h>
 

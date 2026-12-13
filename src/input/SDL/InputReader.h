@@ -2,8 +2,7 @@
 
 #include "game/InputReader.h"
 
-namespace input {
-namespace sdl {
+namespace input::sdl {
 class InputReader : public game::InputReader {
 public:
     ~InputReader() override = default;
@@ -11,5 +10,4 @@ public:
 private:
     game::Messages::List read_input_() override;
 };
-} // namespace sdl
-} // namespace input
+} // namespace input::sdl

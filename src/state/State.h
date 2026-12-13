@@ -5,8 +5,6 @@
 #include "piece/Position.h"
 #include "state/ScoreBoard.h"
 
-#include <memory>
-
 namespace state {
 enum class EState {
     CLEAN,

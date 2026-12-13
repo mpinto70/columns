@@ -4,8 +4,7 @@
 
 #include <vector>
 
-namespace piece {
-namespace mck {
+namespace piece::mck {
 class CreatorCycle : public Creator {
 public:
     CreatorCycle(const std::vector<Piece>& pieces, const std::vector<size_t>& columns);
@@ -19,5 +18,4 @@ private:
     mutable size_t current_piece_;
     mutable size_t current_column_;
 };
-} // namespace mck
-} // namespace piece
+} // namespace piece::mck

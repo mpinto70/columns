@@ -2,9 +2,9 @@
 
 #include "game/Messages.h"
 #include "piece/Board.h"
+#include "piece/Piece.h"
 #include "piece/Position.h"
 
-#include <atomic>
 #include <utility>
 
 namespace game {

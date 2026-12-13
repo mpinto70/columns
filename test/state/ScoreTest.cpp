@@ -1,13 +1,12 @@
 #include "../mck/util/utiltest.h"
+
 #include "state/Score.h"
 
 #include <gtest/gtest.h>
 
 #include <limits>
-#include <stdexcept>
 
-namespace state {
-namespace tst {
+namespace state::tst {
 
 TEST(ScoreTest, create) {
     const Score s1;
@@ -21,8 +20,8 @@ TEST(ScoreTest, compare) {
     const Score s1(1);
     const Score s2(2);
 
-    ::mck::check_assignment(__FILE__, __LINE__, s1, s2);
-    ::mck::check_total_ordering<Score>(__FILE__, __LINE__, { s1, s2 });
+    ::mck::check_assignment(s1, s2);
+    ::mck::check_total_ordering<Score>({ s1, s2 });
 
     static_assert(Score(1) == Score(1), "Oops");
     static_assert(Score(1) != Score(2), "Oops");
@@ -75,5 +74,4 @@ TEST(ScoreTest, reset) {
         EXPECT_EQ(s.total(), 0u) << i;
     }
 }
-} // namespace tst
-} // namespace state
+} // namespace state::tst

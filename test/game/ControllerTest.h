@@ -2,13 +2,12 @@
 
 #include "../mck/game/CanvasMock.h"
 #include "../mck/game/InputReaderMock.h"
+
 #include "game/Controller.h"
-#include "game/Messages.h"
 
 #include <gtest/gtest.h>
 
-namespace game {
-namespace tst {
+namespace game::tst {
 using ::testing::StrictMock;
 
 class ControllerTest : public ::testing::Test {
@@ -21,5 +20,4 @@ protected:
     StrictMock<mck::CanvasMock>* canvas_mock;
     piece::SharedBoard board;
 };
-} // namespace tst
-} // namespace game
+} // namespace game::tst

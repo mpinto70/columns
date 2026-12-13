@@ -4,8 +4,7 @@
 #include "../mck/piece/utilpiece.h"
 #include "../mck/state/utilstate.h"
 
-namespace game {
-namespace tst {
+namespace game::tst {
 using ::testing::Return;
 
 void ControllerTest::SetUp() {
@@ -43,5 +42,4 @@ TEST_F(ControllerTest, run_with_STOP_returns_immediately) {
     mck::prepare_state_draw(*canvas_mock, controller->state());
     controller->run(); // does not hang
 }
-} // namespace tst
-} // namespace game
+} // namespace game::tst

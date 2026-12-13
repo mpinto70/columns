@@ -4,8 +4,7 @@
 
 #include <gmock/gmock.h>
 
-namespace game {
-namespace mck {
+namespace game::mck {
 class CanvasMock : public Canvas {
 public:
     MOCK_METHOD0(start, void());
@@ -16,5 +15,4 @@ public:
     MOCK_METHOD1(draw_, void(const piece::Board::EliminationList&));
     MOCK_METHOD0(finish, void());
 };
-} // namespace mck
-} // namespace game
+} // namespace game::mck

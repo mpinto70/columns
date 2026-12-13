@@ -2,11 +2,7 @@
 
 #include <gtest/gtest.h>
 
-#include <stdexcept>
-#include <utility>
-
-namespace util {
-namespace tst {
+namespace util::tst {
 
 std::vector<size_t> criaVetor(const size_t N) {
     std::vector<size_t> res;
@@ -42,5 +38,4 @@ TEST(RandomTest, get) {
         EXPECT_EQ(Random::get(0), 0u) << i;
     }
 }
-} // namespace tst
-} // namespace util
+} // namespace util::tst

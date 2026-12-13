@@ -1,7 +1,6 @@
 #pragma once
 
-#include <SDL2/SDL.h>
-#include <unistd.h>
+#include <SDL3/SDL.h>
 
 #include <array>
 #include <string>
@@ -14,11 +13,12 @@ class WindowSDL {
 public:
     WindowSDL(
           const std::string& name,
-          size_t left,
-          size_t top,
-          size_t width,
-          size_t height,
+          int left,
+          int top,
+          int width,
+          int height,
           const ColorTripletT& color);
+    ~WindowSDL();
 
     WindowSDL(const WindowSDL&) = delete;
     WindowSDL& operator=(const WindowSDL&) = delete;
@@ -44,8 +44,6 @@ public:
           const ColorTripletT& color);
 
 private:
-    size_t width_;
-    size_t height_;
     SDL_Window* window_;
     SDL_Renderer* renderer_;
     ColorTripletT color_;

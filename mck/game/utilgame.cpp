@@ -3,8 +3,7 @@
 #include "../mck/piece/utilpiece.h"
 #include "../mck/state/utilstate.h"
 
-namespace game {
-namespace mck {
+namespace game::mck {
 
 void prepare_state_draw(::testing::StrictMock<CanvasMock>& canvas_mock, const state::State& state) {
     EXPECT_CALL(canvas_mock, start()).Times(1);
@@ -39,5 +38,4 @@ std::string to_string(EMessage input) {
     }
     return "UNKNOWN EMessage";
 }
-} // namespace mck
-} // namespace game
+} // namespace game::mck

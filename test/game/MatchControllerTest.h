@@ -1,14 +1,12 @@
 #pragma once
 
-#include "../mck/game/CanvasMock.h"
 #include "../mck/game/InputReaderMock.h"
-#include "game/MatchController.h"
-#include "game/Messages.h"
+
+#include "piece/Board.h"
 
 #include <gtest/gtest.h>
 
-namespace game {
-namespace tst {
+namespace game::tst {
 using ::testing::StrictMock;
 
 class MatchControllerTest : public ::testing::Test {
@@ -19,5 +17,4 @@ protected:
     mck::InputReaderMock* input_reader_mock;
     piece::SharedBoard board;
 };
-} // namespace tst
-} // namespace game
+} // namespace game::tst

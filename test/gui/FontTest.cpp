@@ -1,13 +1,11 @@
 #include "../mck/gui/utilgui.h"
 #include "../mck/util/utiltest.h"
+
 #include "gui/Font.h"
 
 #include <gtest/gtest.h>
 
-#include <utility>
-
-namespace gui {
-namespace tst {
+namespace gui::tst {
 
 TEST(FontTest, create) {
     const Font f1("font 1", 1);
@@ -18,7 +16,6 @@ TEST(FontTest, create) {
     EXPECT_EQ(f2.name(), "font 2");
     EXPECT_EQ(f2.size(), 2);
 
-    ::mck::check_assignment(__FILE__, __LINE__, f1, f2);
+    ::mck::check_assignment(f1, f2);
 }
-} // namespace tst
-} // namespace gui
+} // namespace gui::tst

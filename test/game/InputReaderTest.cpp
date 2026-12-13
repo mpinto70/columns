@@ -4,11 +4,7 @@
 
 #include <gmock/gmock.h>
 
-#include <chrono>
-#include <thread>
-
-namespace game {
-namespace tst {
+namespace game::tst {
 
 void InputReaderTest::SetUp() {
     reader.reset(new mck::InputReaderMock);
@@ -61,5 +57,4 @@ TEST_F(InputReaderTest, get_input_with_messages) {
     expect_read_input(reader.get(), { EMessage::Stop });
     expect_read_input(reader.get(), { EMessage::MoveLeft, EMessage::DropDown });
 }
-} // namespace tst
-} // namespace game
+} // namespace game::tst

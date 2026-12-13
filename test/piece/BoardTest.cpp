@@ -1,15 +1,14 @@
 #include "../mck/gui/utilgui.h"
 #include "../mck/piece/utilpiece.h"
 #include "../mck/util/utiltest.h"
+
 #include "piece/Board.h"
 
 #include <gtest/gtest.h>
 
 #include <stdexcept>
-#include <utility>
 
-namespace piece {
-namespace tst {
+namespace piece::tst {
 namespace {
 
 static void check_empty_board(const std::string& msg, size_t w, size_t h) {
@@ -94,7 +93,7 @@ TEST(BoardTest, compare) {
     vec.push_back(std::make_shared<Board>(11, 20));
     vec.push_back(std::make_shared<Board>(11, 21));
 
-    ::mck::check_comparison(__FILE__, __LINE__, vec);
+    ::mck::check_comparison(vec);
 
     const Board tab0(10, 20);
     Board tab1(10, 20);
@@ -537,5 +536,4 @@ TEST(BoardTest, elimination_list_multiple_directions) {
     };
     EXPECT_EQ(list, expected);
 }
-} // namespace tst
-} // namespace piece
+} // namespace piece::tst

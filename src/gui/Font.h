@@ -11,7 +11,7 @@ public:
      * @param name  font name (path to file, for example)
      * @param size  font size
      */
-    Font(const std::string& name, unsigned char size);
+    Font(std::string name, unsigned char size);
 
     const std::string& name() const { return name_; }
 

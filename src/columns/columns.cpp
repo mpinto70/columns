@@ -5,12 +5,14 @@
 #include "input/SDL/InputReader.h"
 #include "piece/CreatorRandom.h"
 
+#include <SDL3/SDL_main.h>
+
 #include <array>
 #include <iostream>
 #include <string>
 
 namespace {
-constexpr const char VERSION[] = "0.8";
+constexpr const char VERSION[] = "0.9";
 
 /// available colors
 const std::array<gui::Color, 5> POSSIBLES = {

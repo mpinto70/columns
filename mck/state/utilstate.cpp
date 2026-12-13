@@ -1,6 +1,7 @@
 #include "utilstate.h"
 
 #include "../mck/piece/utilpiece.h"
+
 #include "state/ScoreBoard.h"
 #include "state/State.h"
 

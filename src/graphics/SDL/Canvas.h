@@ -4,10 +4,7 @@
 #include "graphics/SDL/WindowSDL.h"
 #include "gui/Font.h"
 
-#include <SDL2/SDL.h>
-
-namespace graphics {
-namespace sdl {
+namespace graphics::sdl {
 class Canvas : public game::Canvas {
 public:
     Canvas(
@@ -37,5 +34,4 @@ private:
     void draw_(const piece::Board::EliminationList& elimination_list) override;
     void finish() override;
 };
-} // namespace sdl
-} // namespace graphics
+} // namespace graphics::sdl

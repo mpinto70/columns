@@ -1,17 +1,14 @@
 #include "PieceControllerTest.h"
 
 #include "../mck/piece/utilpiece.h"
+
 #include "game/Messages.h"
 #include "game/PieceController.h"
 #include "piece/Board.h"
 
 #include <gtest/gtest.h>
 
-#include <stdexcept>
-#include <thread>
-
-namespace game {
-namespace tst {
+namespace game::tst {
 
 PieceController PieceControllerTest::create_controller(size_t width, size_t height) {
     board = std::make_shared<piece::Board>(width, height);
@@ -303,5 +300,4 @@ TEST_F(PieceControllerTest, remove_with_added_piece_removes) {
     EXPECT_EQ(removed.second, position);
     EXPECT_FALSE(controller.has_piece());
 }
-} // namespace tst
-} // namespace game
+} // namespace game::tst

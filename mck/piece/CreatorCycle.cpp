@@ -1,7 +1,6 @@
 #include "CreatorCycle.h"
 
-namespace piece {
-namespace mck {
+namespace piece::mck {
 CreatorCycle::CreatorCycle(const std::vector<Piece>& pieces, const std::vector<size_t>& columns)
       : pieces_(pieces),
         columns_(columns),
@@ -25,5 +24,4 @@ size_t CreatorCycle::column() const {
     }
     return column;
 }
-} // namespace mck
-} // namespace piece
+} // namespace piece::mck

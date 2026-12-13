@@ -1,5 +1,6 @@
 #pragma once
 
+#include <compare>
 #include <cstdio>
 
 namespace state {
@@ -17,19 +18,10 @@ public:
 
     void reset() { total_ = 0; }
 
+    constexpr friend std::strong_ordering operator<=>(const Score&, const Score&) = default;
+
 private:
     size_t total_; ///< score
 };
 
-constexpr bool operator==(const Score& lhs, const Score& rhs) {
-    return lhs.total() == rhs.total();
-}
-
-constexpr bool operator!=(const Score& lhs, const Score& rhs) {
-    return not(lhs == rhs);
-}
-
-constexpr bool operator<(const Score& lhs, const Score& rhs) {
-    return lhs.total() < rhs.total();
-}
 } // namespace state

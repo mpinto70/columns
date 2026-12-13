@@ -1,10 +1,7 @@
 #include "Piece.h"
 
-#include "util/Random.h"
-
 #include <algorithm>
 #include <cstring>
-#include <stdexcept>
 
 namespace piece {
 

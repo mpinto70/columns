@@ -1,16 +1,14 @@
 #include "../mck/gui/utilgui.h"
 #include "../mck/piece/utilpiece.h"
 #include "../mck/util/utiltest.h"
+
 #include "piece/Piece.h"
 
 #include <gtest/gtest.h>
 
 #include <algorithm>
-#include <array>
-#include <stdexcept>
 
-namespace piece {
-namespace tst {
+namespace piece::tst {
 
 using gui::Color;
 
@@ -29,7 +27,7 @@ TEST(PieceTest, create) {
         EXPECT_EQ(p2[i], color);
     }
 
-    ::mck::check_assignment(__FILE__, __LINE__, p1, p2);
+    ::mck::check_assignment(p1, p2);
 }
 
 TEST(PieceTest, create_constexpr) {
@@ -108,5 +106,4 @@ TEST(PieceTest, roll) {
         EXPECT_EQ(p[i], color);
     }
 }
-} // namespace tst
-} // namespace piece
+} // namespace piece::tst

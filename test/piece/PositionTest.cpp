@@ -1,13 +1,11 @@
 #include "../mck/piece/utilpiece.h"
 #include "../mck/util/utiltest.h"
+
 #include "piece/Position.h"
 
 #include <gtest/gtest.h>
 
-#include <stdexcept>
-
-namespace piece {
-namespace tst {
+namespace piece::tst {
 
 TEST(PositionTest, create) {
     const Position p1(5);
@@ -20,7 +18,7 @@ TEST(PositionTest, create) {
     EXPECT_EQ(p2.row(), 0u);
     EXPECT_EQ(p2.sub_row(), 0u);
 
-    ::mck::check_assignment(__FILE__, __LINE__, p1, p2);
+    ::mck::check_assignment(p1, p2);
 }
 
 TEST(PositionTest, step_down) {
@@ -106,7 +104,6 @@ TEST(PositionTest, comparison) {
 
     posics.back().step_down();
 
-    ::mck::check_comparison(__FILE__, __LINE__, posics);
+    ::mck::check_comparison(posics);
 }
-} // namespace tst
-} // namespace piece
+} // namespace piece::tst

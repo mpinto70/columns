@@ -4,8 +4,7 @@
 
 #include <gtest/gtest.h>
 
-namespace game {
-namespace tst {
+namespace game::tst {
 class PieceControllerTest : public ::testing::Test {
 protected:
     piece::SharedBoard board;
@@ -20,5 +19,4 @@ protected:
           size_t initial_row = piece::PIECE_SIZE - 1,
           gui::Color color = gui::Color::BLUE);
 };
-} // namespace tst
-} // namespace game
+} // namespace game::tst

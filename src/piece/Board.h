@@ -1,8 +1,8 @@
 #pragma once
 
 #include "gui/Color.h"
-#include "piece/Piece.h"
 
+#include <compare>
 #include <memory>
 #include <vector>
 
@@ -13,9 +13,12 @@ public:
     struct Tile {
         size_t column;
         size_t row;
+
+        friend constexpr std::strong_ordering operator<=>(const Tile&, const Tile&) = default;
     };
 
     using EliminationList = std::vector<Tile>;
+
     /** Creates an empty board with dimensions \p w X \p h.
      * @param w board width in tile squares
      * @param h board height in tile squares
@@ -70,14 +73,6 @@ private:
     void add_diagonal_descending_triplet(std::vector<Tile>& res, size_t i, size_t j) const;
     void add_diagonal_ascending_triplet(std::vector<Tile>& res, size_t i, size_t j) const;
 };
-
-constexpr bool operator==(const Board::Tile& lhs, const Board::Tile& rhs) {
-    return lhs.column == rhs.column && lhs.row == rhs.row;
-}
-
-constexpr bool operator<(const Board::Tile& lhs, const Board::Tile& rhs) {
-    return lhs.column < rhs.column || (lhs.column == rhs.column && lhs.row < rhs.row);
-}
 
 using SharedBoard = std::shared_ptr<Board>;
 using SharedConstBoard = std::shared_ptr<const Board>;
