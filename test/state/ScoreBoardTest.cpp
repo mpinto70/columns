@@ -26,9 +26,9 @@ TEST(ScoreBoardTest, create) {
     EXPECT_EQ(sb3.score(), Score(0));
     EXPECT_EQ(sb3.record(), Score(0));
 
-    ::mck::check_assignment(__FILE__, __LINE__, sb1, sb2);
-    ::mck::check_assignment(__FILE__, __LINE__, sb1, sb3);
-    ::mck::check_assignment(__FILE__, __LINE__, sb2, sb3);
+    ::mck::check_assignment(sb1, sb2);
+    ::mck::check_assignment(sb1, sb3);
+    ::mck::check_assignment(sb2, sb3);
 }
 
 TEST(ScoreBoardTest, create_invalid) {
@@ -42,9 +42,9 @@ TEST(ScoreBoardTest, compare) {
         ScoreBoard(),
     };
 
-    ::mck::check_comparison(__FILE__, __LINE__, v);
-    ::mck::check_comparison(__FILE__, __LINE__, v);
-    ::mck::check_comparison(__FILE__, __LINE__, v);
+    ::mck::check_comparison(v);
+    ::mck::check_comparison(v);
+    ::mck::check_comparison(v);
 }
 
 TEST(ScoreBoardTest, add) {

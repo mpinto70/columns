@@ -2,7 +2,7 @@
 
 namespace mck {
 
-std::string create_message(const std::string& file, const int line) {
-    return file + "(" + std::to_string(line) + ")";
+std::string create_message(std::source_location local) {
+    return std::string(local.file_name()) + "(" + std::to_string(local.line()) + ")";
 }
 } // namespace mck

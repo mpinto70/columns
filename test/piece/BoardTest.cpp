@@ -93,7 +93,7 @@ TEST(BoardTest, compare) {
     vec.push_back(std::make_shared<Board>(11, 20));
     vec.push_back(std::make_shared<Board>(11, 21));
 
-    ::mck::check_comparison(__FILE__, __LINE__, vec);
+    ::mck::check_comparison(vec);
 
     const Board tab0(10, 20);
     Board tab1(10, 20);
