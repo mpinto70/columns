@@ -2,8 +2,7 @@
 
 #include <SDL3/SDL.h>
 
-namespace input {
-namespace sdl {
+namespace input::sdl {
 game::Messages::List InputReader::read_input_() {
     game::Messages::List res;
     SDL_Event event;
@@ -41,5 +40,4 @@ game::Messages::List InputReader::read_input_() {
     }
     return res;
 }
-} // namespace sdl
-} // namespace input
+} // namespace input::sdl

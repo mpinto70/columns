@@ -1,7 +1,6 @@
 #include "Canvas.h"
 
-namespace graphics {
-namespace sdl {
+namespace graphics::sdl {
 namespace {
 
 // colors based on: https://design.va.gov/design/color-palette
@@ -300,5 +299,4 @@ void Canvas::draw_(const piece::Board::EliminationList& elimination_list) {
 void Canvas::finish() {
     window_.update();
 }
-} // namespace sdl
-} // namespace graphics
+} // namespace graphics::sdl

@@ -5,10 +5,7 @@
 
 #include <gtest/gtest.h>
 
-#include <utility>
-
-namespace gui {
-namespace tst {
+namespace gui::tst {
 
 TEST(FontTest, create) {
     const Font f1("font 1", 1);
@@ -21,5 +18,4 @@ TEST(FontTest, create) {
 
     ::mck::check_assignment(__FILE__, __LINE__, f1, f2);
 }
-} // namespace tst
-} // namespace gui
+} // namespace gui::tst

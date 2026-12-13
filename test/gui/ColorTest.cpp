@@ -4,11 +4,9 @@
 
 #include <gtest/gtest.h>
 
-namespace gui {
-namespace tst {
+namespace gui::tst {
 
 TEST(ColorTest, end_color) {
     EXPECT_EQ(::gui::mck::end_color(), static_cast<size_t>(Color::NONE));
 }
-} // namespace tst
-} // namespace gui
+} // namespace gui::tst
