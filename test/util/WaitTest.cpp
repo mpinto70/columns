@@ -4,24 +4,23 @@
 
 #include <chrono>
 
-namespace util {
-namespace tst {
+namespace util::tst {
 
 namespace {
-void check_wait(const size_t mili) {
+void check_wait(const size_t milli) {
     Wait::Clock::time_point after;
 
-    Wait wait(std::chrono::milliseconds{ mili });
+    Wait wait(std::chrono::milliseconds{ milli });
     Wait::Clock::time_point end = wait.end();
     wait.wait();
     after = Wait::Clock::now();
-    EXPECT_LE(end, after) << mili;
+    EXPECT_LE(end, after) << milli;
 
     wait.reset();
     end = wait.end();
     wait.wait();
     after = Wait::Clock::now();
-    EXPECT_LE(end, after) << mili;
+    EXPECT_LE(end, after) << milli;
 }
 } // namespace
 
@@ -35,18 +34,18 @@ TEST(WaitTest, wait) {
 }
 
 namespace {
-void check_end(const size_t mili) {
+void check_end(const size_t milli) {
     Wait::Clock::time_point before = Wait::Clock::now();
-    Wait wait(std::chrono::milliseconds{ mili });
-    Wait::Clock::time_point end = before + std::chrono::milliseconds{ mili };
-    EXPECT_LT(before, wait.end()) << mili;
-    EXPECT_LE(end, wait.end()) << mili;
+    Wait wait(std::chrono::milliseconds{ milli });
+    Wait::Clock::time_point end = before + std::chrono::milliseconds{ milli };
+    EXPECT_LT(before, wait.end()) << milli;
+    EXPECT_LE(end, wait.end()) << milli;
 
     before = Wait::Clock::now();
     wait.reset();
-    end = before + std::chrono::milliseconds{ mili };
-    EXPECT_LT(before, wait.end()) << mili;
-    EXPECT_LE(end, wait.end()) << mili;
+    end = before + std::chrono::milliseconds{ milli };
+    EXPECT_LT(before, wait.end()) << milli;
+    EXPECT_LE(end, wait.end()) << milli;
 }
 } // namespace
 
@@ -58,5 +57,4 @@ TEST(WaitTest, end) {
         check_end(30);
     }
 }
-} // namespace tst
-} // namespace util
+} // namespace util::tst
