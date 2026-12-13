@@ -3,14 +3,12 @@
 #include <gtest/gtest.h>
 
 #include <chrono>
-#include <utility>
 
 namespace util {
 namespace tst {
 
 namespace {
 void check_wait(const size_t mili) {
-    using namespace std::rel_ops;
     Wait::Clock::time_point after;
 
     Wait wait(std::chrono::milliseconds{ mili });

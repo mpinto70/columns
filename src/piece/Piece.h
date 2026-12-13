@@ -39,9 +39,7 @@ public:
     void roll_up();
     void roll_down();
 
-    friend bool operator==(const Piece& lhs, const Piece& rhs) {
-        return lhs.colors_ == rhs.colors_;
-    }
+    constexpr friend bool operator==(const Piece& lhs, const Piece& rhs) = default;
 
 private:
     std::array<gui::Color, PIECE_SIZE> colors_; ///< the piece

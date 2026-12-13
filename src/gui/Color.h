@@ -1,7 +1,5 @@
 #pragma once
 
-#include <cstddef>
-
 namespace gui {
 
 enum class Color {

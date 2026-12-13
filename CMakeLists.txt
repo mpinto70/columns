@@ -5,6 +5,8 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 set(CMAKE_CXX_FLAGS " \
     -Wno-parentheses \
     -Werror \
@@ -21,6 +23,7 @@ include_directories(
 )
 
 include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/UnitTest.cmake)
+include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/SDL.cmake)
 # include(${CMAKE_CURRENT_SOURCE_DIR}/cmake/CppCheck.cmake)
 
 # Recurse subdirectories

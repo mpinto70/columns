@@ -7,14 +7,10 @@
 
 #include <gtest/gtest.h>
 
-#include <type_traits>
-#include <utility>
-
 namespace state {
 namespace tst {
 
 TEST(StateTest, create_puts_in_initial) {
-    using namespace std::rel_ops;
     const piece::SharedConstBoard board1 = std::make_shared<piece::Board>(10, 20);
     const piece::SharedConstBoard board2 = std::make_shared<piece::Board>(11, 20);
     SharedScoreBoard score_board1 = std::make_shared<ScoreBoard>(Score(25));
@@ -38,7 +34,6 @@ TEST(StateTest, create_puts_in_initial) {
 }
 
 TEST(StateTest, transition_to_falling) {
-    using namespace std::rel_ops;
     const piece::SharedConstBoard board = std::make_shared<piece::Board>(10, 20);
     SharedScoreBoard score_board = std::make_shared<ScoreBoard>(Score(25));
     const piece::Piece next = piece::mck::create_piece_ascending(17);
@@ -60,7 +55,6 @@ TEST(StateTest, transition_to_falling) {
 }
 
 TEST(StateTest, transition_still_falling) {
-    using namespace std::rel_ops;
     const piece::SharedConstBoard board = std::make_shared<piece::Board>(10, 20);
     SharedScoreBoard score_board = std::make_shared<ScoreBoard>(Score(25));
     const piece::Piece next = piece::mck::create_piece_ascending(17);
@@ -85,7 +79,6 @@ TEST(StateTest, transition_still_falling) {
 }
 
 TEST(StateTest, transition_to_eliminating) {
-    using namespace std::rel_ops;
     piece::SharedBoard board = std::make_shared<piece::Board>(10, 20);
     SharedScoreBoard score_board = std::make_shared<ScoreBoard>(Score(25));
     const piece::Piece next = piece::mck::create_piece_ascending(17);
@@ -114,7 +107,6 @@ TEST(StateTest, transition_to_eliminating) {
 }
 
 TEST(StateTest, transition_to_eliminated) {
-    using namespace std::rel_ops;
     piece::SharedBoard board = std::make_shared<piece::Board>(10, 20);
     SharedScoreBoard score_board = std::make_shared<ScoreBoard>(Score(25));
     const piece::Piece next = piece::mck::create_piece_ascending(17);

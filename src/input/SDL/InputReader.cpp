@@ -1,6 +1,6 @@
 #include "InputReader.h"
 
-#include <SDL2/SDL.h>
+#include <SDL3/SDL.h>
 
 namespace input {
 namespace sdl {
@@ -9,14 +9,13 @@ game::Messages::List InputReader::read_input_() {
     SDL_Event event;
     while (SDL_PollEvent(&event)) {
         // If user closes the window
-        if (event.type == SDL_QUIT) {
+        if (event.type == SDL_EVENT_QUIT || event.type == SDL_EVENT_WINDOW_CLOSE_REQUESTED) {
             res.push_back(game::EMessage::Stop);
             return res;
         }
         // If user presses any key
-        if (event.type == SDL_KEYDOWN) {
-            /* Check the SDLKey values and move change the coordinates */
-            switch (event.key.keysym.sym) {
+        if (event.type == SDL_EVENT_KEY_DOWN) {
+            switch (event.key.key) {
                 case SDLK_LEFT:
                     res.push_back(game::EMessage::MoveLeft);
                     break;

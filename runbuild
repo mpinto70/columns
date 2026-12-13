@@ -15,7 +15,7 @@ _do_build() {
     echo "Building ..."
     cmake ..
     _check "cmake"
-    make -j8
+    make -j1
     _check "make"
     cd ..
 }

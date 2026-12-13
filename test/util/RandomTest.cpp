@@ -2,9 +2,6 @@
 
 #include <gtest/gtest.h>
 
-#include <stdexcept>
-#include <utility>
-
 namespace util {
 namespace tst {
 

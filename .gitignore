@@ -4,6 +4,8 @@ bin/
 lib/
 gtest/
 
+.clangd
+
 # Prerequisites
 *.d
 
