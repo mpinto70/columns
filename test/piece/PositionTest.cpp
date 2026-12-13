@@ -5,10 +5,7 @@
 
 #include <gtest/gtest.h>
 
-#include <stdexcept>
-
-namespace piece {
-namespace tst {
+namespace piece::tst {
 
 TEST(PositionTest, create) {
     const Position p1(5);
@@ -109,5 +106,4 @@ TEST(PositionTest, comparison) {
 
     ::mck::check_comparison(__FILE__, __LINE__, posics);
 }
-} // namespace tst
-} // namespace piece
+} // namespace piece::tst

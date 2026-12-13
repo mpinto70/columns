@@ -7,10 +7,8 @@
 #include <gtest/gtest.h>
 
 #include <stdexcept>
-#include <utility>
 
-namespace piece {
-namespace tst {
+namespace piece::tst {
 namespace {
 
 static void check_empty_board(const std::string& msg, size_t w, size_t h) {
@@ -538,5 +536,4 @@ TEST(BoardTest, elimination_list_multiple_directions) {
     };
     EXPECT_EQ(list, expected);
 }
-} // namespace tst
-} // namespace piece
+} // namespace piece::tst

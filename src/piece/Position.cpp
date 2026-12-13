@@ -1,7 +1,5 @@
 #include "Position.h"
 
-#include <stdexcept>
-
 namespace piece {
 
 void Position::step_down() {

@@ -7,8 +7,7 @@
 #include <algorithm>
 #include <stdexcept>
 
-namespace piece {
-namespace tst {
+namespace piece::tst {
 
 using gui::Color;
 
@@ -63,5 +62,4 @@ TEST(CreatorRandomTest, column_specific) {
         EXPECT_THROW(creator->column(), std::runtime_error);
     }
 }
-} // namespace tst
-} // namespace piece
+} // namespace piece::tst

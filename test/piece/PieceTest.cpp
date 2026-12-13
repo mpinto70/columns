@@ -7,11 +7,8 @@
 #include <gtest/gtest.h>
 
 #include <algorithm>
-#include <array>
-#include <stdexcept>
 
-namespace piece {
-namespace tst {
+namespace piece::tst {
 
 using gui::Color;
 
@@ -109,5 +106,4 @@ TEST(PieceTest, roll) {
         EXPECT_EQ(p[i], color);
     }
 }
-} // namespace tst
-} // namespace piece
+} // namespace piece::tst
