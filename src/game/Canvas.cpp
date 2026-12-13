@@ -1,7 +1,5 @@
 #include "Canvas.h"
 
-#include <stdexcept>
-
 namespace game {
 
 void Canvas::draw(const state::State& state) {

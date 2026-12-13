@@ -4,8 +4,7 @@
 
 #include <gmock/gmock.h>
 
-namespace game {
-namespace mck {
+namespace game::mck {
 
 class InputReaderMock : public InputReader {
 public:
@@ -15,5 +14,4 @@ public:
 
     MOCK_METHOD0(read_input_, Messages::List());
 };
-} // namespace mck
-} // namespace game
+} // namespace game::mck

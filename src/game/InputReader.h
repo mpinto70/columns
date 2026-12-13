@@ -2,7 +2,6 @@
 
 #include "game/Messages.h"
 
-#include <atomic>
 #include <memory>
 
 namespace game {

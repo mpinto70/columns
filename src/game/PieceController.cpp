@@ -1,9 +1,5 @@
 #include "PieceController.h"
 
-#include <chrono>
-#include <iostream>
-#include <thread>
-
 namespace game {
 PieceController::PieceController(piece::SharedConstBoard board)
       : board_(board),
