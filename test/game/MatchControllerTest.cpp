@@ -1,12 +1,12 @@
 #include "MatchControllerTest.h"
 
-#include "../../mck/piece/CreatorCycle.h"
 #include "../mck/game/utilgame.h"
 #include "../mck/piece/utilpiece.h"
 #include "../mck/state/utilstate.h"
 
-namespace game {
-namespace tst {
+#include "game/MatchController.h"
+
+namespace game::tst {
 void MatchControllerTest::SetUp() {
     input_reader_mock = new mck::InputReaderMock();
     InputReaderPtr input_reader(input_reader_mock);
@@ -160,5 +160,4 @@ TEST_F(MatchControllerTest, tick_after_elimination_list_eliminates) {
     EXPECT_EQ(state.board(), *board);
     EXPECT_EQ(state.next(), pieces[1]);
 }
-} // namespace tst
-} // namespace game
+} // namespace game::tst

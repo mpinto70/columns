@@ -2,13 +2,9 @@
 
 #include "../mck/game/InputReaderMock.h"
 
-#include "game/InputReader.h"
-#include "game/Messages.h"
-
 #include <gtest/gtest.h>
 
-namespace game {
-namespace tst {
+namespace game::tst {
 using ::testing::StrictMock;
 
 class InputReaderTest : public ::testing::Test {
@@ -18,5 +14,4 @@ protected:
 
     std::unique_ptr<mck::InputReaderMock> reader;
 };
-} // namespace tst
-} // namespace game
+} // namespace game::tst

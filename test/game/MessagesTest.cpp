@@ -2,8 +2,7 @@
 
 #include <gtest/gtest.h>
 
-namespace game {
-namespace tst {
+namespace game::tst {
 
 TEST(MessagesTest, create) {
     Messages msgs;
@@ -51,5 +50,4 @@ TEST(MessagesTest, clear) {
     msgs.clear();
     EXPECT_EQ(msgs.get(), Messages::List());
 }
-} // namespace tst
-} // namespace game
+} // namespace game::tst
