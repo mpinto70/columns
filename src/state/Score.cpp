@@ -1,9 +1,5 @@
 #include "Score.h"
 
-#include "piece/Piece.h"
-
-#include <stdexcept>
-
 namespace state {
 
 void Score::add(size_t n) {

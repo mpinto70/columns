@@ -1,7 +1,5 @@
 #include "State.h"
 
-#include <utility>
-
 namespace state {
 
 State::State(piece::SharedConstBoard board, SharedConstScoreBoard score_board)

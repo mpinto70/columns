@@ -2,6 +2,7 @@
 
 #include "../mck/game/CanvasMock.h"
 #include "../mck/game/InputReaderMock.h"
+
 #include "game/Controller.h"
 #include "game/Messages.h"
 

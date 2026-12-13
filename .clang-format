@@ -53,7 +53,7 @@ Cpp11BracedListStyle: false
 DerivePointerAlignment: false
 IncludeBlocks:   Regroup
 IncludeCategories:
-  - Regex:           '^<\.\./'
+  - Regex:           '^"\.\./'
     Priority:        120
   - Regex:           '^<brasa/'
     Priority:        150

@@ -1,14 +1,14 @@
 #include "../mck/piece/utilpiece.h"
 #include "../mck/state/utilstate.h"
 #include "../mck/util/utiltest.h"
+
 #include "piece/Board.h"
 #include "state/ScoreBoard.h"
 #include "state/State.h"
 
 #include <gtest/gtest.h>
 
-namespace state {
-namespace tst {
+namespace state::tst {
 
 TEST(StateTest, create_puts_in_initial) {
     const piece::SharedConstBoard board1 = std::make_shared<piece::Board>(10, 20);
@@ -128,5 +128,4 @@ TEST(StateTest, transition_to_eliminated) {
     EXPECT_TRUE(state.has_next());
     EXPECT_EQ(state.next(), next);
 }
-} // namespace tst
-} // namespace state
+} // namespace state::tst

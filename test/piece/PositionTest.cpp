@@ -1,5 +1,6 @@
 #include "../mck/piece/utilpiece.h"
 #include "../mck/util/utiltest.h"
+
 #include "piece/Position.h"
 
 #include <gtest/gtest.h>

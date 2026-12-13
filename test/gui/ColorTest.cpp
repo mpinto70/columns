@@ -1,4 +1,5 @@
 #include "../mck/gui/utilgui.h"
+
 #include "gui/Color.h"
 
 #include <gtest/gtest.h>

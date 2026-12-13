@@ -1,4 +1,5 @@
 #include "../mck/piece/utilpiece.h"
+
 #include "piece/CreatorRandom.h"
 
 #include <gtest/gtest.h>

@@ -1,5 +1,6 @@
 #include "../mck/gui/utilgui.h"
 #include "../mck/util/utiltest.h"
+
 #include "gui/Font.h"
 
 #include <gtest/gtest.h>

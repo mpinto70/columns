@@ -1,15 +1,14 @@
 #include "../mck/state/utilstate.h"
 #include "../mck/util/utiltest.h"
+
 #include "state/Score.h"
 #include "state/ScoreBoard.h"
 
 #include <gtest/gtest.h>
-#include <stdio.h>
 
 #include <stdexcept>
 
-namespace state {
-namespace tst {
+namespace state::tst {
 
 TEST(ScoreBoardTest, create) {
     const Score rc1(20);
@@ -85,5 +84,4 @@ TEST(ScoreBoardTest, reset) {
     EXPECT_EQ(sb.record(), Score(52));
     EXPECT_EQ(sb.score(), Score(0));
 }
-} // namespace tst
-} // namespace state
+} // namespace state::tst

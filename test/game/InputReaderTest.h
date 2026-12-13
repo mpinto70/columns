@@ -1,6 +1,7 @@
 #pragma once
 
 #include "../mck/game/InputReaderMock.h"
+
 #include "game/InputReader.h"
 #include "game/Messages.h"
 

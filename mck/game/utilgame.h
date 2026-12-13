@@ -1,6 +1,7 @@
 #pragma once
 
 #include "../mck/game/CanvasMock.h"
+
 #include "game/Messages.h"
 
 namespace game {

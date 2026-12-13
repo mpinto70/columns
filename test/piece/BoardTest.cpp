@@ -1,6 +1,7 @@
 #include "../mck/gui/utilgui.h"
 #include "../mck/piece/utilpiece.h"
 #include "../mck/util/utiltest.h"
+
 #include "piece/Board.h"
 
 #include <gtest/gtest.h>

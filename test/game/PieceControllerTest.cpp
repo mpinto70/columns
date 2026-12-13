@@ -1,6 +1,7 @@
 #include "PieceControllerTest.h"
 
 #include "../mck/piece/utilpiece.h"
+
 #include "game/Messages.h"
 #include "game/PieceController.h"
 #include "piece/Board.h"
